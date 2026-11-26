@@ -1,178 +1,52 @@
-# 📒 Daily Learning Log - Data Analytics Journey
+# Students Performance - ML Project
 
-> Documenting my daily progress in Data Analytics
+## Project Overview
+This project analyzes student performance data to predict Math Score using Linear Regression built from scratch with NumPy.
 
-### 🔥 Streak: Day 1
+We used the StudentsPerformance dataset which contains 1000 students with details like gender, race/ethnicity, parental education, lunch type, test preparation course, and scores in math, reading, and writing.
 
-#### 📅 2026 
+## Dataset
+- **Source:** StudentsPerformance.csv
+- **Rows:** 1000 students
+- **Columns:** 8 (gender, race_ethnicity, parental_level_of_education, lunch, test_preparation_course, math_score, reading_score, writing_score)
 
-| Date | Topic Learned | What I Did | Resource |
-|------|---------------|------------|----------|
-| 02  | EDA Basics | Analyzed student dataset, 5 visualizations | YouTube + Kaggle |
-| 03  | SQL Joins | Practiced INNER, LEFT JOIN on 100 rows | W3Schools |
-| 04  | *Today's Plan* | Power BI Dashboard | - |
+## Tasks Completed
 
-### 🎯 This Week's Goals
-- [x] Complete Student Performance EDA
-- [ ] Learn Advanced SQL
-- [ ] Build 1 Power BI Dashboard
-- [ ] 5 LeetCode SQL questions
+1. **Task 1 - Load Data:** Loaded CSV using Pandas
+2. **Task 2 - TMDB API:** Fetched popular movies data from TMDB API and saved as tmdb_movies.csv
+3. **Task 3 - Numpy Basics:** Created arrays, reshaping, slicing, and operations
+4. **Task 4 - Pandas Basics:** DataFrame operations, filtering, groupby
+5. **Task 5 - Understanding Data:** Checked shape, dtypes, missing values, duplicates
+6. **Task 6 - Data Cleaning:** Cleaned column names, handled missing values, removed duplicates, saved cleaned_students.csv
+7. **Task 7 - Feature Preparation:** Label Encoding, One-Hot Encoding, Train/Test Split (80/20)
+8. **Task 8 - Visualization:** Histogram, Boxplots, Correlation Heatmap
+9. **Task 9 - ML Model:** Linear Regression from scratch using Gradient Descent
+10. **Task 10 - Results:** Saved model_results.csv
 
-### 📚 Resources I'm Using
-- Python - Kaggle Learn
-- SQL - W3Schools
-- Power BI - Microsoft Learn
+## Model Results
+- **Model:** Linear Regression (Gradient Descent)
+- **Train/Test Split:** 800 / 200
+- **Evaluation Metrics:** MSE and R2 Score
+- Check `model_results.csv` for final numbers.
 
----
+## Key Findings
+- Reading and Writing scores are highly correlated with Math score.
+- Students who completed Test Preparation Course scored higher.
+- Parental education level also affects student performance.
 
-## 🔥 Streak: Day 2 - Data Gathering with JSON & SQL
-**Topic:** JSON, SQL Data Gathering & Role in Agentic AI
+## Files in this Project
+- `main.ipynb` - Main Jupyter Notebook with all tasks
+- `StudentsPerformance.csv` - Original dataset
+- `cleaned_students.csv` - Cleaned dataset
+- `tmdb_movies.csv` - Movies data from TMDB API
+- `model_results.csv` - Final model metrics
+- `README.md` - Project documentation
 
-**What I Learned:**
-- How to gather data using JSON and SQL
-- Role of structured data in AI Agents
+## How to Run
+1. Install requirements: `pip install pandas numpy matplotlib seaborn`
+2. Open `main.ipynb` in VS Code
+3. Run cells from top to bottom (Run All)
+4. For Task 2, add your TMDB API Key
 
-## 🔥 Streak: Day 3 - Data Gathering using APIs
-**Topic:** Data Gathering using APIs for AI Apps and Agents
-
-**What I Learned:**
-- How to fetch data from APIs for AI applications
-- Use of APIs in building AI Agents
-
-## 🔥 Streak: Day 4 - API Publishing
-**Topic:** Data Gathering Using API and Publishing
-
-**What I Learned:**
-- How to publish data through APIs
-- End-to-end API data flow
-
-##  🔥 Streak: Day 5 - Data Cleaning
-**Topic:** Data Cleaning in ML, AI Data Management
-
-**What I Learned:**
-- Importance of clean data in ML and AI
-- Handling missing values, duplicates and inconsistencies
-
-## 🔥 Streak:  Day 6 - Automated Data Cleaning
-**Topic:** Automated Data Cleaning and Its Importance
-
-**What I Learned:**
-- Automated techniques for data cleaning
-- Why automation saves time in large datasets
-
-## 🔥 Streak: Day 7 - Exploratory Data Analysis
-**Topic:** Exploratory Data Analysis Steps
-
-**What I Learned:**
-- Steps of EDA
-- Understanding data patterns, distributions and outliers
-
-## 🔥 Streak: Day 8 - EDA and Feature Engineering
-**Topic:** Exploratory Data Analysis & Feature Engineering
-
-**What I Learned:**
-- How EDA helps in creating better features
-- Introduction to Feature Engineering
-
-## 🔥 Streak: Day 9 - Feature Engineering & Encoding
-**Topic:** Feature Engineering and Feature Encoding
-
-**What I Learned:**
-- Creating new features from raw data
-- Different encoding techniques for categorical data
-
-## 🔥 Streak: Day 10 - One Hot Encoder & Feature Scaling
-**Topic:** One Hot Encoder, Standardization & Normalization
-
-**What I Learned:**
-- One Hot Encoding for categorical variables
-- Difference between Standardization and Normalization
-
-## 🔥 Streak: Day 11 - Column Transformer & ML Pipeline
-**Topic:** Column Transformer and ML Pipeline
-
-**What I Learned:**
-- Applying different transformations to different columns
-- Building a complete ML Pipeline
-
-## 🔥 Streak: Day 12 - Train, Validation & Test Data
-**Topic:** Train vs Validation vs Test Data & Cross Validation
-
-**What I Learned:**
-- Difference between Train, Validation and Test sets
-- Importance of Cross Validation
-
-## 🔥 Streak: Day 13 - Linear Regression & Metrics
-**Topic:** Linear Regression, Metrics, Overfitting & Underfitting
-
-**What I Learned:**
-- Linear Regression algorithm
-- Metrics: RMSE, MAE, MSE
-- Concepts of Overfitting, Underfitting, Variance and Bias
-
-## 🔥 Streak: Day 14 - 18 Nov 2026
-
-### Topic: Feature Engineering & ML Pipeline (Titanic Dataset)
-
-**What I Learned:**
-- Feature Engineering: Created FamilySize and IsAlone features
-- Encoding: Compared get_dummies vs OneHotEncoder with ColumnTransformer
-- Scaling: Compared StandardScaler vs MinMaxScaler
-- Built a Full ML Pipeline (Imputation + Scaling + Encoding + Model)
-- Model Evaluation using Logistic Regression
-
-**Result:**
-- Accuracy: 83%
-- Key Insight: Female passengers and 1st Class passengers had the highest survival chances.
-
-**Files:**
-- [assignment.ipynb](./assignment.ipynb)
-- [train.csv](./train.csv)
-
-
-# Day 15 - Machine Learning Basics
-
-## What I Learned Today:
-- ML Pipeline
-- Train vs Validation vs Test Data & Cross Validation
-- Machine Learning Algorithm - Linear Regression
-- Metrics in Regression - RMSE, MAE, MSE
-- Overfitting, Underfitting, Variance & Bias
-- Logistic Regression
-- Classification Metrics - Accuracy, Precision, Recall
-- Naive Bayes
-- K Nearest Neighbors (KNN)
-
-## What I Built:
-1. **Linear Regression** - Predicted on Housing Dataset and evaluated using RMSE, MAE, MSE
-2. **Logistic Regression** - Classification with Confusion Matrix, Accuracy, Precision, Recall
-3. **KNN vs Naive Bayes** - Compared both algorithms on the same dataset
-
-## Key Learning:
-Overfitting happens when the model memorizes the training data. 
-Balancing Bias and Variance is the real skill in Machine Learning.
-
-# Day 16 - Core Algorithms 
-
-## Dataset Used
-Indian House Price Dataset - 29451 rows
-Target Column: TARGET(PRICE_IN_LACS)
-
-## Tasks Covered
-1. Linear Regression - RMSE, MAE, R2 + Actual vs Predicted Graph
-2. MAE, MSE, RMSE Calculation
-3. Logistic Regression
-4. Naive Bayes
-5. KNN with K=3,5,7,9,11
-6. Classification Metrics - Accuracy, Precision, Recall, F1 + Confusion Matrix
-7. Overfitting / Underfitting - Train vs Test Accuracy
-8. Bias & Variance - Theory
-
-## Conclusion
-Balanced Model (max_depth=5) gave best result with Low Bias + Low Variance.
-
-## Tech Stack
-Python | Pandas | Scikit-learn | Matplotlib
-
-  
-**Maintained by:** [Shweta Arabole](https://github.com/shwetaarabole91-Dev)
+## Tools Used
+- Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, VS Code
