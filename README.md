@@ -1,4 +1,4 @@
-# Assignment 22 - Embeddings & Vector Databases
+# Task 22 - Embeddings & Vector Databases
 **Name:** Shweta Arabole
 
 ## Overview
@@ -17,6 +17,7 @@ We built an End-to-End Similarity Search Pipeline.
 9. FAISS vs ChromaDB Comparison - See `Task9_Comparison.md`
 10. End-to-End Pipeline - See `main.py`
 11. Observations & Insights - See `Task11_Observations.md`
+
 
 
 
