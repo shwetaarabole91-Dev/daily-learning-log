@@ -22,3 +22,25 @@ We built an End-to-End Similarity Search Pipeline.
 ```bash
 pip install -r requirements.txt
 python main.py
+
+## 📅  Dec 2026 - Task 23: RAG (Retrieval Augmented Generation)
+
+**Course:** TuteDude GenAI
+
+**What I Learned Today:**
+- RAG kya hota hai aur kyu zaruri hai
+- Normal Search vs MMR Search ka difference
+- Multi-Query Retriever se recall kaise badhta hai
+- Contextual Compression se context kaise clean karte hai
+- FAISS Vector Store + Embeddings ka use
+
+**What I Built:**
+- Task 1 to Task 6 - Complete RAG Pipeline
+- Final Project: YouTube Video RAG - Video ka transcript fetch karke uska summary banaya (English + Marathi me)
+
+**Key Learning:**
+Good RAG = Good Retrieval + Good Filtering + Good Generation
+
+**Tools Used:** Python, LangChain, FAISS
+
+**GitHub Repo:** GenAI-Task23-Shweta
