@@ -18,11 +18,6 @@ We built an End-to-End Similarity Search Pipeline.
 10. End-to-End Pipeline - See `main.py`
 11. Observations & Insights - See `Task11_Observations.md`
 
-## How to Run
-```bash
-pip install -r requirements.txt
-python main.py
-.
 
 
 **## 📅  Dec 2026 - Task 23: RAG (Retrieval Augmented Generation)**
