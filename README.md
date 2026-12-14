@@ -22,9 +22,10 @@ We built an End-to-End Similarity Search Pipeline.
 ```bash
 pip install -r requirements.txt
 python main.py
+.
 
 
-## 📅  Dec 2026 - Task 23: RAG (Retrieval Augmented Generation)
+**## 📅  Dec 2026 - Task 23: RAG (Retrieval Augmented Generation)**
 
 **Course:** TuteDude GenAI
 
